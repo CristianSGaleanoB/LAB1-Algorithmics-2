@@ -1,0 +1,26 @@
+# Archivos compilados de Java
+/out/
+*.class
+
+# Archivos específicos de IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Archivos de registro (logs)
+*.log
+log/
+
+# Archivos temporales
+*.tmp
+*~
+
+# Paquetes y dependencias (si se usaran)
+/lib/
+/build/
+/target/
+.gradle/
